@@ -1,0 +1,10 @@
+idx,true,true_name,pred,pred_name,p_pred,p_true
+279,1,Fresh_Potol_Leaf,9,Radish_Flea_Beetle_Damage,0.9642,0.0033
+552,3,Fresh_Radish_Leaf,9,Radish_Flea_Beetle_Damage,0.9981,0.0019
+577,3,Fresh_Radish_Leaf,9,Radish_Flea_Beetle_Damage,0.9952,0.0048
+578,3,Fresh_Radish_Leaf,9,Radish_Flea_Beetle_Damage,0.9467,0.0532
+580,3,Fresh_Radish_Leaf,9,Radish_Flea_Beetle_Damage,0.7591,0.2407
+743,4,Potato_Late_Blight_Fungus,3,Fresh_Radish_Leaf,0.7095,0.2017
+796,5,Potato_Leaf_Mosaic,9,Radish_Flea_Beetle_Damage,0.9920,0.0079
+797,5,Potato_Leaf_Mosaic,9,Radish_Flea_Beetle_Damage,0.6687,0.3310
+1718,11,Radish_White_Mold,10,Radish_Scab,0.9969,0.0031

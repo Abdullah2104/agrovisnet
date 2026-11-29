@@ -1,0 +1,6 @@
+corruption,accuracy_at_severity_5,mean_accuracy_severity_1_5,mean_drop_from_clean
+additive_noise,20.16%,63.37%,36.15%
+brightness_decrease,23.21%,65.88%,33.64%
+brightness_increase,23.85%,56.40%,43.12%
+gaussian_blur,64.06%,90.40%,9.12%
+jpeg_compression,67.81%,91.85%,7.67%

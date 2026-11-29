@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software (code, trained weights or experiment outputs),
+  please cite it using the metadata below. If you use the BD-PlantDX dataset
+  or the AgroVisNet method, please cite the paper given under
+  "preferred-citation".
+type: software
+title: "AgroVisNet: code, trained models and experiment outputs"
+abstract: >-
+  Code, trained Keras and TensorFlow Lite models, and experiment outputs for
+  AgroVisNet, a lightweight convolutional network for radish, potato and
+  pointed gourd disease classification, evaluated on the expert-validated
+  BD-PlantDX benchmark.
+authors:
+  - family-names: Mandal
+    given-names: Md. Abdullah
+    affiliation: >-
+      Department of Computer Science and Engineering, Bangladesh Army
+      University of Science and Technology
+    email: abdullahmandalm@gmail.com
+  - family-names: Ahmed
+    given-names: Saad
+    affiliation: >-
+      Department of Computer Science and Engineering, Rajshahi University of
+      Engineering and Technology
+  - family-names: Syfullah
+    given-names: Md. Khalid
+    affiliation: >-
+      Department of Computer Science and Engineering, Bangladesh Army
+      University of Science and Technology
+repository-code: "https://github.com/Abdullah2104/agrovisnet"
+license: MIT
+keywords:
+  - plant disease classification
+  - lightweight convolutional network
+  - expert-validated dataset
+  - edge deployment
+  - explainable artificial intelligence
+preferred-citation:
+  type: article
+  title: >-
+    AgroVisNet: A lightweight Convolutional Network and the BD-PlantDX
+    Expert-Validated Benchmark for Radish, Potato and Pointed Gourd Disease
+    Classification
+  authors:
+    - family-names: Mandal
+      given-names: Md. Abdullah
+    - family-names: Ahmed
+      given-names: Saad
+    - family-names: Syfullah
+      given-names: Md. Khalid
+  year: 2026
+  doi: 10.48550/arXiv.2609.10469
+  url: "https://arxiv.org/abs/2609.10469"
+  repository: "https://arxiv.org/abs/2609.10469"
+  notes: "arXiv preprint arXiv:2609.10469 [cs.CV]"

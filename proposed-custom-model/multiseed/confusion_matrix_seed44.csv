@@ -1,0 +1,13 @@
+,Fresh_Potato_Leaf,Fresh_Potol_Leaf,Fresh_Radish,Fresh_Radish_Leaf,Potato_Late_Blight_Fungus,Potato_Leaf_Mosaic,Potato_Nutrient_Deficiency,Potol_Downy_Mildew,Radish_Alternaria_Brassicae,Radish_Flea_Beetle_Damage,Radish_Scab,Radish_White_Mold
+Fresh_Potato_Leaf,150,1,0,0,0,0,0,0,0,1,0,0
+Fresh_Potol_Leaf,1,151,0,0,0,0,0,0,0,0,0,0
+Fresh_Radish,0,0,174,0,0,0,0,0,0,0,0,0
+Fresh_Radish_Leaf,0,0,0,156,0,0,0,0,0,1,0,0
+Potato_Late_Blight_Fungus,1,0,0,0,150,0,0,0,0,0,0,0
+Potato_Leaf_Mosaic,0,0,0,0,0,152,0,0,0,0,0,0
+Potato_Nutrient_Deficiency,0,0,0,0,0,0,152,0,0,0,0,0
+Potol_Downy_Mildew,0,0,0,0,0,0,0,153,0,0,0,0
+Radish_Alternaria_Brassicae,0,0,0,0,0,0,0,0,154,0,0,0
+Radish_Flea_Beetle_Damage,0,0,0,1,0,0,0,0,0,151,0,0
+Radish_Scab,0,0,0,0,0,0,0,0,0,0,168,0
+Radish_White_Mold,0,0,0,0,0,0,0,0,0,0,0,153

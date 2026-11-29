@@ -1,0 +1,4 @@
+model_variant,size_MB,cpu_1thread_ms,cpu_1thread_std_ms,cpu_2thread_ms,cpu_2thread_std_ms,cpu_4thread_ms,cpu_4thread_std_ms,gpu_delegate_ms,gpu_delegate_std_ms,nnapi_ms,nnapi_std_ms,headline_config,headline_latency_ms,headline_fps,peak_mem_MB,init_ms
+Plant_Classification_Model_dynamic.tflite,0.4311676025390625,10.101,0.892,6.059,0.073,4.378,0.065,,,9.569,0.152,xnnpack_4t,4.378,228.41,,
+Plant_Classification_Model_fp32.tflite,1.1744117736816406,12.831,0.207,7.61,0.243,5.469,0.471,,,17.64,0.012,xnnpack_4t,5.469,182.85,,
+Plant_Classification_Model_int8_full.tflite,0.46106719970703125,6.023,0.027,3.468,0.004,2.33,0.048,,,5.853,0.024,xnnpack_4t,2.33,429.18,,

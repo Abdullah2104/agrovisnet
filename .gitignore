@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local data and scratch outputs (the dataset is hosted externally)
+Dataset_F/
+data/
+/kaggle/
+outputs/
+gradcam_out/
+*.zip
+*.tar.gz
+
+# Credentials (never commit)
+kaggle.json
+.env
+*.pem
+*.key
+
+# Large intermediate artifacts not tracked by this repository
+*.pth
+*.h5

@@ -1,0 +1,14 @@
+{
+  "params": 292132,
+  "best_epoch": 114,
+  "train_accuracy": 0.9941803812980652,
+  "train_loss": 0.053438834846019745,
+  "val_accuracy": 0.9935821294784546,
+  "val_loss": 0.05660749226808548,
+  "test_accuracy": 0.9919488430023193,
+  "test_loss": 0.07002272456884384,
+  "accuracy": 0.9919488515273502,
+  "weighted_precision": 0.9921465867512418,
+  "weighted_recall": 0.9919488515273502,
+  "weighted_f1": 0.9919196171474743
+}

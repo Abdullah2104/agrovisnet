@@ -1,0 +1,14 @@
+# Treat model files and figures as binary (no diff, no line-ending conversion)
+*.keras   binary
+*.tflite  binary
+*.pdf     binary
+*.png     binary
+*.jpg     binary
+
+# Notebooks dominate the language statistics; count them as Jupyter
+*.ipynb   linguist-language=Jupyter-Notebook
+
+# Git LFS is NOT required: every file is < 6 MB and the repository is ~85 MB.
+# If larger checkpoints are added later, uncomment the lines below and run `git lfs install`.
+# *.keras  filter=lfs diff=lfs merge=lfs -text
+# *.tflite filter=lfs diff=lfs merge=lfs -text

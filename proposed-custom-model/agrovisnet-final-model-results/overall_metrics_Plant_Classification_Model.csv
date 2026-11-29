@@ -1,0 +1,2 @@
+params,best_epoch,train_accuracy,train_loss,val_accuracy,val_loss,test_accuracy,test_loss,accuracy,weighted_precision,weighted_recall,weighted_f1
+290572,102,0.997814596,0.046858184,0.997323334,0.044317491,0.995187163,0.05734643,0.995187166,0.995344713,0.995187166,0.995211002

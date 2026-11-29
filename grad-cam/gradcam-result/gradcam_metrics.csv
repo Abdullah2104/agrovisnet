@@ -1,0 +1,4 @@
+Method,Avg. drop (%),Increase (%),Deletion AUC,Insertion AUC
+Grad-CAM,41.52,0.50,0.356,0.932
+Grad-CAM++,61.62,0.00,0.340,0.925
+Random CAM (control),nan,nan,0.225,0.902
